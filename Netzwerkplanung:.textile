@@ -1,31 +1,22 @@
-<pre><code>interne ASN: 65022
-IPv4 Subnetz: 10.172.0.0/16
-IPv6 Subnetz: fdca:ffee:fc0f::/64
-bgp Trier1: ipv4: 10.207.0.220, ipv6: fec0::a:cf:0:dc
+<pre><code>InterCity ASN: 65022
+unser eigenes IPv4 Subnetz: 10.172.0.0/16
+unser eigenes IPv6 Subnetz: fdca:ffee:fc0f::/64
+bgp Trier1 (Server Draco): ipv4: 10.207.0.220, ipv6: fec0::a:cf:0:dc
 bgp Trier2: ipv4: 10.207.0.221, ipv6: fec0::a:cf:0:dd
 unsere TLD: .fftr
 
 
-host draco {
-	hardware ethernet :::::;
-	fixed-address 10.172.0.11;
-}
+host draco = 10.172.0.11
 
-host elmira {
-	hardware ethernet :::::;
-	fixed-address 10.172.0.12;
-}
+host elmira = 10.172.0.12
 
-host salem {
-	hardware ethernet :::::;
-	fixed-address 10.172.0.13;
-}
+host salem = 10.172.0.13
 
 10.172.0.1 - 10.172.0.100 reserviert für Netzhardware
 10.172.1.1 - 10.172.2.254 für Richtfunkstrecken
 10.172.3.1 - 10.172.5.254 für feste IP-Adressen über DHCP-Vergabe nutzbar
 
-br-fftr   Link encap:Ethernet  HWaddr de:3c:54:ca:72:60  
+Bridge auf Draco: br-fftr   Link encap:Ethernet  HWaddr de:3c:54:ca:72:60  
 ..........inet addr:10.172.0.11  Bcast:10.172.255.255  Mask:255.255.0.0
 ..........inet6 addr: fdca:ffee:fc0f::11/64 Scope:Global
 ..........inet6 addr: fe80::dc3c:54ff:feca:7260/64 Scope:Link
