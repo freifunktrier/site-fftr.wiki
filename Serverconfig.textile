@@ -1,4 +1,4 @@
-"Etwas veraltete Gateway-Aufbauanleitung":https://wiki.freifunk.net/Freifunk_Hamburg/Gateway#Einwahlknoten
+"Etwas veraltete Gateway-Aufbauanleitung - siehe hier":https://wiki.freifunk.net/Freifunk_Hamburg/Gateway#Einwahlknoten
 
 <pre><code>Batman-ADV:
 <hexa-> wir beziehen das von der original webseite
