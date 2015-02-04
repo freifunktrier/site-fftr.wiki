@@ -19,4 +19,5 @@ Welcome to the site-fftr wiki!
 * Flyer, Aufkleber, ...
 * Diskussion, ob Peering mit ChaosVPN gewünscht ist oder nicht
 * Integration mit Maschinendeck e.V.
-* ...
+* Freifunk Rheinland e.V. für VPN und Zusammenarbeit fragen
+* Werben, dass wir auch Eifel und Richtung Saarland abdecken?
