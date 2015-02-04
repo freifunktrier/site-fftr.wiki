@@ -6,8 +6,8 @@ Batman-ADV:
 muss bei Kernelupdate irgendwie mitgezogen werden
 
 Crontabs:
-<ranlvor> /5 .......   /root/bin/autoupdate_fastd_keys.sh > /dev/null 2>&1
-<ranlvor> /5 .......   /home/dhcpstatic/updateStatics.sh > /dev/null 2>&1 
+<ranlvor> /5 .......   /root/bin/autoupdate_fastd_keys.sh
+<ranlvor> /5 .......   /home/dhcpstatic/updateStatics.sh
 
 
 ikeine-ahnung@draco:~$ ifconfig
