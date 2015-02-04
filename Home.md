@@ -1,0 +1,21 @@
+Welcome to the site-fftr wiki!
+
+
+## TODO Liste zum Freifunkaufbau:
+* 
+
+### TODO Serverereinrichtung:
+* batman-adv auf 2014.4 upgraden (repo suchen, kompilieren und einrichten...)
+* Firewallregeln für Serverabsicherung erstellen und testen
+* radvd für RA->IPV6
+* ntp
+* OpenVPN einrichten mit den Zugangsdaten von 
+* bridge für alles außer VPN==Internet
+* bird6 + tinc + bgb für InterCity-VPN und dn42-Peering
+* 
+
+### Organisatorisches TODO:
+* Flyer, Aufkleber, ...
+* Diskussion, ob Peering mit ChaosVPN gewünscht ist oder nicht
+* Integration mit Maschinendeck e.V.
+* ...
