@@ -19,7 +19,8 @@ PermitRootLogin no
 PasswordAuthentication no
 PubkeyAuthentication yes</code></pre>
 
-root-Crontabs:
+root-Crontabs
+
 	*/5 * * * *   /root/bin/autoupdate_fastd_keys.sh
 	*/5 * * * *   /home/dhcpstatic/updateStatics.sh
 	*/5 * * * *   /root/ffmap-backend/mkmap.sh /var/www/html/map
@@ -27,7 +28,8 @@ root-Crontabs:
 
 //TODO: Non-Root-Crontabs
 
-ifconfig:
+ifconfig
+
 	bat0      Link encap:Ethernet  HWaddr de:87:4a:94:cd:b3  
 	          inet6 addr: fe80::dc87:4aff:fe94:cdb3/64 Scope:Link
 	          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
