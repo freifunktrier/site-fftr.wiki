@@ -7,6 +7,18 @@
 <hexa-> sind ja nur ein .ko, und ein binary (für batctl)
 muss bei Kernelupdate irgendwie mitgezogen werden
 
+
+apt-get install batctl fastd bridge-utils git isc-dhcp-server radvd openvpn iptables-persistent dnsmasq tinc bird bird6 
+batman-adv Version muss bei Firmware und Server übereinsteimmen. 2013.4 ist nicht upgradefähig, also sollten wir mit 2014.4 direkt starten.
+
+
+
+nano /etc/ssh/sshd_config 
+eintragen:
+PermitRootLogin no
+PasswordAuthentication no
+PubkeyAuthentication yes</code></pre>
+
 root-Crontabs:
 	*/5 * * * *   /root/bin/autoupdate_fastd_keys.sh
 	*/5 * * * *   /home/dhcpstatic/updateStatics.sh
@@ -69,18 +81,6 @@ ifconfig:
 	          TX packets:2776148 errors:0 dropped:0 overruns:0 carrier:0
 	          collisions:0 txqueuelen:100 
 	          RX bytes:4062591090 (4.0 GB)  TX bytes:235101567 (235.1 MB)
-
-
-apt-get install batctl fastd bridge-utils git isc-dhcp-server radvd openvpn iptables-persistent dnsmasq tinc bird bird6 
-batman-adv Version muss bei Firmware und Server übereinsteimmen. 2013.4 ist nicht upgradefähig, also sollten wir mit 2014.4 direkt starten.
-
-
-
-nano /etc/ssh/sshd_config 
-eintragen:
-PermitRootLogin no
-PasswordAuthentication no
-PubkeyAuthentication yes</code></pre>
 
 /etc/network/interfaces
 
