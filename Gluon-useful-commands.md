@@ -7,3 +7,4 @@
 * **logread | grep fastd** - print all lines from syslog that contains "fastd"
 * **logread -f** - print new lines from syslog as they come in
 * **cat filename** - print text-content of the file
+* **batctl gwl** - print list of discovered gateways and which is selected
